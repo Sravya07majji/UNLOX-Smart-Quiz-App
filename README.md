@@ -43,6 +43,16 @@ lib/
 │   └── instruction_tile.dart
 └── main.dart
 ```
+## App Screenshots
+
+### Home Screen
+![Home Screen](screenshots/home_screen.png)
+
+### Quiz Screen
+![Quiz Screen](screenshots/quiz_screen.png)
+
+### Result Screen
+![Result Screen](screenshots/result_screen.png)
 
 ## How to Run the Project
 
