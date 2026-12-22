@@ -49,10 +49,10 @@ lib/
 ![Home Screen](screenshots/home_screen.png)
 
 ### Quiz Screen
-![Quiz Screen](screenshots/quiz_screen.png)
+![Quiz Screen](screenshots/Quiz_screen.png)
 
 ### Result Screen
-![Result Screen](screenshots/result_screen.png)
+![Result Screen](screenshots/Result_screen.png)
 
 ## How to Run the Project
 
