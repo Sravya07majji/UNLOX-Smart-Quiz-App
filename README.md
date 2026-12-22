@@ -1,17 +1,67 @@
-# smart_quiz_app
+# UNLOX Smart Quiz App
 
-A new Flutter project.
+A Flutter-based interactive quiz application designed to test and improve users' knowledge through category-based quizzes.
 
-## Getting Started
+## About the Project
 
-This project is a starting point for a Flutter application.
+UNLOX Smart Quiz App is a simple and user-friendly quiz application developed using Flutter and Dart. Users can select a quiz category, answer randomized questions, track their scores, and view their performance.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Category-based quizzes (Technology and Science).
+- Randomized questions for every quiz attempt.
+- 30-second timer for each question.
+- Score calculation and result display.
+- High-score tracking for each category.
+- Dark Mode support.
+- Simple and user-friendly interface.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+- Flutter
+- Dart
+- Android Studio
+- Visual Studio Code
+- Shared Preferences
+
+## Project Structure
+
+```text
+lib/
+├── data/
+│   ├── questions.dart
+│   └── score_storage.dart
+├── models/
+│   └── question_model.dart
+├── screens/
+│   ├── home_screen.dart
+│   ├── instructions_screen.dart
+│   ├── quiz_screen.dart
+│   └── result_screen.dart
+├── widgets/
+│   ├── category_card.dart
+│   └── instruction_tile.dart
+└── main.dart
+```
+
+## How to Run the Project
+
+1. Install Flutter SDK.
+2. Clone this repository.
+3. Open the project in VS Code.
+4. Open the terminal and run:
+
+```bash
+flutter pub get
+flutter run
+```
+
+## GitHub Repository
+
+https://github.com/Sravya07majji/UNLOX-Smart-Quiz-App
+
+## Developed By
+
+Sravya Majji
+
+**Project:** UNLOX Smart Quiz App
